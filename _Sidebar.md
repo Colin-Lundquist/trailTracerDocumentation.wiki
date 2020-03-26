@@ -1,1 +1,1 @@
-- https://github.com/Colin-Lundquist/trailTracerDocumentation/blob/master/trailTracer_Rev_6.pdf
+- [trailTracer Documentation](https://github.com/Colin-Lundquist/trailTracerDocumentation/blob/master/trailTracer_Rev_6.pdf)
